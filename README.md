@@ -1,2 +1,2 @@
 # nintendoboi
-What's up guys
+What's up guys! Welcome to my website! 

@@ -1,0 +1,133 @@
+/* Body styling */
+.seo{
+    background-color: lightblue;
+}
+
+/* h1 and h2 styling */
+h1{
+    text-align: center;
+    color: green;
+}
+
+/* p styling */
+p{
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: red;
+}
+
+/* General table styling */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    text-align: left;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Header styling */
+th{
+    background-color: #4a90e2;
+    color: #ffffff;
+    padding: 12px 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Cell padding and borders */
+td, th{
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Zebra striping for alternating rows */
+tbody tr:nth-child(even){
+    background-color: #f9f9f9;
+}
+
+/* Hover effect for rows */
+tbody tr:hover{
+    background-color: #f1f7fc;
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* Remove bottom border for the last row */
+tbody tr:last-child td{
+    border-bottom: none;
+}
+
+/* ol styling */
+ol{
+    border-color: yellow;
+    border-style: dotted;
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+}
+
+#web{
+    text-align: center;
+    color: green;
+}
+
+
+#sleep{
+    text-align: center;
+    color: green;
+}
+
+/* Hover effect for links */
+a:hover{
+    color: blue;
+}
+
+/* Color for list items */
+li{
+    color: green;
+}
+
+/* color for links */
+a{
+    color: white;
+}
+
+/* styles the full-width background bar */
+.navbar{
+    background-color: purple;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+/* Styles individual navigation links */
+.nav-link{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px; 
+    border-right: 1px solid #7aa3b8;
+}
+
+/* Removes the border from the last link so it doesn't look out of place */
+.nav-link:last-child{
+    border-right: none;
+}
+
+.nav-link:hover{
+    text-decoration: underline;
+}
+
+/* footer styling */
+footer{
+    background-color: orange;
+}
+
+/* color for references links */
+#cube{
+    color:red;
+}
