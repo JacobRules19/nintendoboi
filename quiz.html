@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO Self-Assessment Quiz</title>
+    <!-- Style for the quiz-->
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header{
+            background-color: #263b5e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav{
+            background-color: #172a45;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover{
+            color: #66ccff;
+        }
+
+        .container{
+            max-width: 850px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .timer{
+            position: sticky;
+            top: 0;
+            background: #e8f1ff;
+            padding: 15px;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 8px;
+            color: #174b91;
+        }
+
+        .question{
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            background-color: #fafafa;
+        }
+
+        .question h3{
+            color: #263b5e;
+        }
+
+        input[type="text"]{
+            padding: 10px;
+            width: 90%;
+            max-width: 400px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        label{
+            display: block;
+            margin: 12px 0;
+            cursor: pointer;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 8px;
+        }
+
+        button{
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 10px 5px;
+        }
+
+        #submitBtn{
+            background-color: #247b45;
+            color: white;
+        }
+
+        #resetBtn{
+            background-color: #263b5e;
+            color: white;
+        }
+
+        button:hover{
+            opacity: 0.85;
+        }
+
+        #results{
+            display: none;
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f1f5f9;
+        }
+
+        .pass{
+            color: green;
+            font-weight: bold;
+        }
+
+        .fail{
+            color: red;
+            font-weight: bold;
+        }
+
+        .correct{
+            color: green;
+            font-weight: bold;
+        }
+
+        .incorrect{
+            color: red;
+            font-weight: bold;
+        }
+
+        .question-result{
+            border-bottom: 1px solid #ccc;
+            padding: 12px 0;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>SEO Self-Assessment Quiz</h1>
+    <p>Test your knowledge of Search Engine Optimization</p>
+</header>
+<nav>
+    <ul>
+        <li><a class="nav-link" href="index.html">HomePage</a></li>
+        <li><a class="nav-link" href="topic1.html">On-Page SEO</a></li>
+        <li><a class="nav-link" href="topic2.html">Off-Page SEO</a></li>
+        <li><a class="nav-link" href="references.html">References and Resources</a></li>
+        <li><a class="nav-link" href="keyconcepts.html">Key Concepts</a></li>
+        <li><a class="nav-link" href="aboutme.html">About Me</a></li>
+        <li><a class="nav-link" href="quiz.html">Quiz</a></li>
+    </ul>
+</nav>
+<div class="container">
+<h2>Test Your SEO Knowledge</h2>
+<p>Answer all 10 questions to test your understanding of SEO, On-Page SEO, and Off-Page SEO. You have 10 minutes to complete the quiz.</p>
+<div class="timer">
+Time Remaining: <span id="timer">10:00</span> <!-- 10 minute timer-->
+</div>
+<form id="quizForm">
+<!-- Question 1: Fill in the Blank-->
+ <div class="question">
+<h3>1. Fill in the Blank</h3>
+<p>What does SEO stand for?</p>
+<input type="text" id="q1" placeholder="Enter your answer"> <!-- Creates a textbox for the question-->
+ </div>
+ <!-- Question 2: Fill in the Blank-->
+  <div class="question">
+  <h3>2. Fill in the Blank</h3>
+  <p>What HTML element is commonly used to describe the title of a webpage in search results?</p>
+  <input type="text" id="q2" placeholder="Enter your answer"> <!-- Creates a textbox for the question-->
+  </div>
+<!-- Question 3: Multiple Choice-->
+<div class="question">
+<h3>3. Multiple Choice</h3>
+<p>What is the main purpose of SEO?</p>
+<label><input type="radio" name="q3" value="a"> <!-- Creates a radio button for the question-->
+    A. Make websites load slower
+</label>
+<label><input type="radio" name="q3" value="b"> 
+    B. Improve a website's visibility in search engines
+</label>
+<label><input type="radio" name="q3" value="c"> 
+    C. Remove website content
+</label>
+<label><input type="radio" name="q3" value="d"> 
+    D. Prevent people from visiting websites
+</label>
+</div>
+<!-- Question 4: Multiple Choice-->
+<div class="question">
+<h3>4. Multiple Choice</h3>
+<p>Which of the following is an example of On-Page SEO?</p>
+<label><input type="radio" name="q4" value="a">
+    A. Promoting your website on Instagram
+</label>
+<label><input type="radio" name="q4" value="b">
+    B. Editing your paragraphs in your website
+</label>
+<label><input type="radio" name="q4" value="c">
+    C. Getting backlinks from other websites
+</label>
+<label><input type="radio" name="q4" value="d">
+    D. Paying another website to advertise yours
+</label>
+</div>
+<!-- Question 5: Multiple Choice-->
+<div class="question">
+<h3>5. Multiple Choice</h3>
+<p>What is a backlink?</p>
+<label><input type="radio" name="q5" value="a">
+    A. Links from other websites that direct users to your website
+</label>
+<label><input type="radio" name="q5" value="b">
+    B. Links that go back to the homepage of a site
+</label>
+<label><input type="radio" name="q5" value="c">
+    C. Links that do not do anything
+</label>
+<label><input type="radio" name="q5" value="d">
+    D. Links that are empty or null
+</label>
+</div>
+<!-- Question 6: Multiple Selection-->
+<div class="question">
+<h3>6. Multiple Selection</h3>
+<p>Which of the following are examples of Off-Page SEO?</p> 
+<label><input type="checkbox" name="q6" value="a"> <!-- Creates a checkbox for the question-->
+    A. Promoting your website on Social Media
+</label>   
+<label><input type="checkbox" name="q6" value="b"> 
+    B. Editing your title tags in your site 
+</label>
+<label><input type="checkbox" name="q6" value="c">
+    C. Improving image alt text
+</label>
+<label><input type="checkbox" name="q6" value="d">
+    D. Receiving backlinks from other websites
+</label>
+</div>
+<!-- Question 7: True or False-->
+ <div class="question">
+ <h3>7. True or False</h3>
+ <p>Off-Page SEO focuses on activities outside your website that can improve its search engine rankings.</p>
+ <label><input type="radio" name="q7" value="true">
+    True
+</label>
+<label><input type="radio" name="q7" value="false">
+    False
+</label>
+</div>
+<!-- Question 8: True or False-->
+<div class="question">
+<h3>8. True or False</h3>
+<p>Keyword Optimization is an important part of SEO.</p>
+<label><input type="radio" name="q8" value="true"> <!-- Creates a radio button and assigns the value to "true"-->
+    True
+</label>
+<label><input type="radio" name="q8" value="false"> <!-- Creates a radio button and assigns the value to "false"-->
+    False
+</label>
+</div>
+<!-- Question 9: True or False-->
+<div class="question">
+<h3>9. True or False</h3>
+<p>Having a mobile-friendly website can help improve the user experience and SEO.</p>
+<label><input type="radio" name="q9" value="true">
+    True
+</label>
+<label><input type="radio" name="q9" value="false">
+    False
+</label>
+</div>
+<!-- Question 10: True or False-->
+<div class="question">
+    <h3>10. True or False</h3>
+
+    <p>
+        High-quality website content can help attract visitors
+        and improve SEO.
+    </p>
+
+    <label>
+        <input type="radio" name="q10" value="true">
+        True
+    </label>
+
+    <label>
+        <input type="radio" name="q10" value="false">
+        False
+    </label>
+</div>
+<div style="text-align: center;">
+    <button type="submit" id="submitBtn">
+        Submit Quiz
+    </button>
+    <button type="reset" id="resetBtn">
+        Retake Quiz
+    </button>
+</div>
+</form>
+<!-- Results appear here-->
+<div id="results" style="display: none;">
+    <h2>Quiz results</h2>
+    <div id="scoreDisplay"></div>
+    <div id="timeDisplay"></div>
+    <div id="questionResults"></div>
+</div>
+</div>
+<footer>This is a class project and here is the link to the class site: <a href="https://ksuweb.github.io/IT3203/" target="_blank">Intro to Web Development Class Site</a></footer>
+<script src="quiz.js" defer></script>
+</body>
+</html>
